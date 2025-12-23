@@ -1,0 +1,66 @@
+LAMMPS (22 Jul 2025 - Update 2)
+OMP_NUM_THREADS environment is not set. Defaulting to 1 thread.
+  using 1 OpenMP thread(s) per MPI task
+Lattice spacing in x,y,z = 1.6795962 1.6795962 1.6795962
+Created orthogonal box = (0 0 0) to (83.97981 83.97981 83.97981)
+  1 by 1 by 1 MPI processor grid
+Created 500000 atoms
+  using lattice units in orthogonal box = (0 0 0) to (83.97981 83.97981 83.97981)
+  create_atoms CPU = 0.036 seconds
+Generated 0 of 0 mixed pair_coeff terms from geometric mixing rule
+Neighbor list info ...
+  update: every = 20 steps, delay = 0 steps, check = no
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 3.3
+  ghost atom cutoff = 3.3
+  binsize = 1.65, bins = 51 51 51
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair lj/cut, perpetual
+      attributes: half, newton on
+      pair build: half/bin/atomonly/newton
+      stencil: half/bin/3d
+      bin: standard
+Setting up Verlet run ...
+  Unit style    : lj
+  Current step  : 0
+  Time step     : 0.005
+Per MPI rank memory allocation (min/avg/max) = 217.4 | 217.4 | 217.4 Mbytes
+   Step          Temp          E_pair         E_mol          TotEng         Press     
+         0   3             -6.9361631      0             -2.4361721     -3.9768534    
+       100   1.6539197     -4.9410966      0             -2.460222       5.4991054    
+       200   1.6461019     -4.930046       0             -2.4608981      5.5667269    
+       300   1.6460675     -4.9303504      0             -2.4612541      5.5679295    
+       400   1.6456015     -4.929938       0             -2.4615407      5.5681295    
+       500   1.6450811     -4.9294774      0             -2.4618608      5.5710298    
+       600   1.6434352     -4.9272631      0             -2.4621153      5.5774567    
+       700   1.6420841     -4.9255514      0             -2.4624302      5.5850269    
+       800   1.6428271     -4.9269459      0             -2.4627102      5.5805288    
+       900   1.6428632     -4.9273157      0             -2.4630258      5.5805667    
+      1000   1.6434847     -4.928513       0             -2.4632909      5.5724983    
+Loop time of 406.806 on 1 procs for 1000 steps with 500000 atoms
+
+Performance: 1061.932 tau/day, 2.458 timesteps/s, 1.229 Matom-step/s
+99.8% CPU use with 1 MPI tasks x 1 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 355.07     | 355.07     | 355.07     |   0.0 | 87.28
+Neigh   | 41.982     | 41.982     | 41.982     |   0.0 | 10.32
+Comm    | 2.2753     | 2.2753     | 2.2753     |   0.0 |  0.56
+Output  | 0.014996   | 0.014996   | 0.014996   |   0.0 |  0.00
+Modify  | 6.0665     | 6.0665     | 6.0665     |   0.0 |  1.49
+Other   |            | 1.393      |            |       |  0.34
+
+Nlocal:         500000 ave      500000 max      500000 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+Nghost:         127485 ave      127485 max      127485 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+Neighs:    3.16908e+07 ave 3.16908e+07 max 3.16908e+07 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+
+Total # of neighbors = 31690751
+Ave neighs/atom = 63.381502
+Neighbor list builds = 50
+Dangerous builds not checked
+Total wall time: 0:06:47

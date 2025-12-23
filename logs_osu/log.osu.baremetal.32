@@ -1,0 +1,26 @@
+umar@earth04:~/proyek-akhir/osu-micro-benchmarks-7.3/c/mpi/collective/blocking$ mpirun -np 32 ./osu_alltoall
+
+# OSU MPI All-to-All Personalized Exchange Latency Test v7.3
+# Datatype: MPI_CHAR.
+# Size       Avg Latency(us)
+1                      15.34
+2                      15.30
+4                      16.04
+8                      16.42
+16                     16.70
+32                     21.10
+64                     24.37
+128                    31.69
+256                    62.53
+512                    78.34
+1024                  102.18
+2048                  166.30
+4096                  316.68
+8192                  378.87
+16384                 551.48
+32768                1019.73
+65536                3662.94
+131072               9773.44
+262144              19493.42
+524288              38105.36
+1048576             75364.79
